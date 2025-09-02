@@ -1,6 +1,20 @@
-# Shopping Cart - Web Masters
+# ShopMaster
 
-This is a web application for a shopping cart built with React. It allows users to browse products, search for them, add them to their cart, and manage their orders.
+---
+
+## Table of Contents
+
+1. [Overview](#overview)
+2. [Features](#features)
+3. [Technologies Used](#technologies-used)
+4. [Folder Structure](#folder-structure)
+5. [Author](#author)
+
+---
+
+## Overview
+
+A simple and responsive shopping cart application built with React.js, React Router, Context Api, and Tailwind CSS. This project demonstrates how to manage a global cart state using React Context, display items dynamically, and provide users with an interactive shopping experience.
 
 ---
 
@@ -9,6 +23,9 @@ This is a web application for a shopping cart built with React. It allows users 
 - User authentication (login/register)
 - Product browsing
 - Search functionality
+- Product filtering
+- Add to favorites
+- Add to cart
 - Shopping cart management
 - Responsive design
 
@@ -62,7 +79,7 @@ shopping-cart-web-masters
     │   └───Home.jsx
     │
     ├───router
-    │    └───routes.jsx
+    │   └───routes.jsx
     │
     ├───App.jsx
     │
@@ -73,7 +90,8 @@ shopping-cart-web-masters
 
 ---
 
-## Abdelaziz Mohamed
+## Author
 
+- **Eng:** Abdelaziz Mohamed
 - **LinkedIn:** [Abdelaziz Mohamed - LinkedIn](https://www.linkedin.com/in/abdelaziz/)
 - **GitHub:** [Abdelaziz Mohamed - GitHub](https://github.com/Abdelaziz-Mohammed)
